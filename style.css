@@ -1,0 +1,27 @@
+/*
+Theme Name: financeiro
+Author: Gustavo Gotardi
+Description: Meu tema financeiro.
+Version: 1.0
+Text Domain: financeiro
+*/
+ body {
+            font-family: 'Roboto', Roboto, Arial, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .bg-cred {
+            background-color: #0f2a2a;
+        }
+
+        .border-color {
+            border: 2px solid #0f2a2a;
+        }
+
+        .text-cred {
+            color: #0f2a2a;
+        }
+
+        .accent-green {
+            background-color: #22c55e;
+        }
